@@ -1,4 +1,4 @@
-package day1;
+package Java;
 
 import java.util.Scanner;
 
